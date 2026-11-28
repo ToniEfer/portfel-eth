@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27T21:14:26.972Z",
+  "updated": "2026-11-28T19:59:23.031Z",
   "sources": [
     "Decrypt",
     "Cointelegraph",
@@ -42,11 +42,11 @@
       "body": "Ethlabs co-founder Julian Ma told Cointelegraph that AI poses a more immediate threat as Ethereum prepares for one of its biggest security overhauls since the Merge."
     },
     {
-      "title": "Morning Minute: Ethereum Focuses on Security As AI Threats Rise",
-      "url": "https://decrypt.co/383945/morning-minute-ethereum-focuses-on-security-as-ai-threats-rise",
-      "source": "Decrypt",
-      "date": "25 listopada",
-      "body": "The Ethereum Foundation pulls its quantum-resistance deadline forward to end 2028, as AI labs say their next models are too dangerous."
+      "title": "Ethereum Foundation doubles protocol security team ahead of overhaul",
+      "url": "https://cointelegraph.com/news/ethereum-foundation-doubles-protocol-security-team-amid-ai-quantum-overhaul?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "date": "24 listopada",
+      "body": "The foundation said its next upgrade will be harder than the Merge, and the required pace of development will make it easier to ship bugs."
     }
   ]
 }
