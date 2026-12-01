@@ -1,11 +1,17 @@
 {
-  "updated": "2026-11-28T19:59:23.031Z",
+  "updated": "2026-12-01T01:58:20.477Z",
   "sources": [
     "Decrypt",
-    "Cointelegraph",
-    "CoinDesk"
+    "Cointelegraph"
   ],
   "items": [
+    {
+      "title": "Tom Lee’s Bitmine Adds $12.5M in Ethereum, Citing Fears Encryption May Be Cracked",
+      "url": "https://decrypt.co/384260/tom-lee-bitmine-ethereum-fears-encryption-may-be-cracked",
+      "source": "Decrypt",
+      "date": "30 listopada",
+      "body": "Chairman Tom Lee pointed to fears that AI may be breaking encryption like 2048-bit RSA to argue institutions will flock to blockchain settlement—but cryptographers say the underlying result…"
+    },
     {
       "title": "What's on the Ethereum Roadmap: Glamsterdam, Hegotá and Beyond",
       "url": "https://decrypt.co/resources/whats-on-ethereum-roadmap-glamsterdam-hegota-beyond",
@@ -26,13 +32,6 @@
       "source": "Cointelegraph",
       "date": "27 listopada",
       "body": "Glamsterdam’s Hoodi upgrade was delayed in October after concerns that changes to gas pricing could break some existing smart contracts."
-    },
-    {
-      "title": "Ethereum's much-awaited Glamsterdam upgrade cleared for December test. Here's what to know",
-      "url": "https://www.coindesk.com/tech/2026/11/27/ethereum-s-much-awaited-glamsterdam-upgrade-cleared-for-december-test-here-s-what-to-know",
-      "source": "CoinDesk",
-      "date": "27 listopada",
-      "body": "Developers have agreed to keep the planned storage charges despite concerns about some existing smart contracts, ending seven weeks of delays to the next major test."
     },
     {
       "title": "Ethereum Foundation backs Keccak-256 to counter quantum, AI threats",
