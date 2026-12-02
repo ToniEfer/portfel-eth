@@ -1,30 +1,24 @@
 {
-  "updated": "2026-12-01T01:58:20.477Z",
+  "updated": "2026-12-02T02:22:11.848Z",
   "sources": [
+    "CoinDesk",
     "Decrypt",
     "Cointelegraph"
   ],
   "items": [
+    {
+      "title": "Ethereum researcher says Anthropic's AI finding vindicates Bitcoin's bet on hashes",
+      "url": "https://www.coindesk.com/tech/2026/12/01/ethereum-researcher-says-anthropic-s-ai-finding-vindicates-bitcoin-s-bet-on-hashes",
+      "source": "CoinDesk",
+      "date": "1 grudnia",
+      "body": "Researcher Justin Drake says Bitcoin and Ethereum picked the right shield against future quantum computers and wants other blockchains to copy it, while Ethereum cofounder Vitalik Buterin…"
+    },
     {
       "title": "Tom Lee’s Bitmine Adds $12.5M in Ethereum, Citing Fears Encryption May Be Cracked",
       "url": "https://decrypt.co/384260/tom-lee-bitmine-ethereum-fears-encryption-may-be-cracked",
       "source": "Decrypt",
       "date": "30 listopada",
       "body": "Chairman Tom Lee pointed to fears that AI may be breaking encryption like 2048-bit RSA to argue institutions will flock to blockchain settlement—but cryptographers say the underlying result…"
-    },
-    {
-      "title": "What's on the Ethereum Roadmap: Glamsterdam, Hegotá and Beyond",
-      "url": "https://decrypt.co/resources/whats-on-ethereum-roadmap-glamsterdam-hegota-beyond",
-      "source": "Decrypt",
-      "date": "27 listopada",
-      "body": "Ethereum has rolled out a steady stream of upgrades since 2022. Here’s how those changes fit together—and what’s still ahead."
-    },
-    {
-      "title": "Ethereum Sets December 15 Date for Delayed Glamsterdam Testnet Upgrade",
-      "url": "https://decrypt.co/384104/ethereum-sets-december-15-date-for-delayed-glamsterdam-testnet-upgrade",
-      "source": "Decrypt",
-      "date": "27 listopada",
-      "body": "Core developers will ship Glamsterdam's contested gas changes unaltered, after security concerns halted the Hoodi fork in October."
     },
     {
       "title": "Ethereum devs set Glamsterdam’s Hoodi rollout for mid-December after delays",
@@ -46,6 +40,13 @@
       "source": "Cointelegraph",
       "date": "24 listopada",
       "body": "The foundation said its next upgrade will be harder than the Merge, and the required pace of development will make it easier to ship bugs."
+    },
+    {
+      "title": "BTCS offloads $44M in ETH to reduce DeFi debt amid market downturn",
+      "url": "https://cointelegraph.com/news/btcs-offloads-44m-eth-reduce-defi-debt-market-downturn?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "date": "23 listopada",
+      "body": "BTCS sold more than half its Ether holdings to reduce leverage following the market sell-off, while BitMine added another 7,819 ETH to its treasury."
     }
   ]
 }
