@@ -1,16 +1,23 @@
 {
-  "updated": "2026-12-03T07:13:10.683Z",
+  "updated": "2026-12-04T07:54:16.304Z",
   "sources": [
-    "Decrypt",
-    "Cointelegraph"
+    "Cointelegraph",
+    "Decrypt"
   ],
   "items": [
     {
-      "title": "Tom Lee’s Bitmine Adds $12.5M in Ethereum, Citing Fears Encryption May Be Cracked",
-      "url": "https://decrypt.co/384260/tom-lee-bitmine-ethereum-fears-encryption-may-be-cracked",
+      "title": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
+      "url": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "date": "4 grudnia",
+      "body": "Developers aim to launch the test Tuesday across 182 nodes to see how quickly the network can process votes signed with quantum-resistant keys."
+    },
+    {
+      "title": "Ethereum's Vitalik Buterin Criticizes 'Vagueposting' Over AI Threats to Cryptography",
+      "url": "https://decrypt.co/384466/vitalik-buterin-criticizes-vagueposting-over-ai-threats-to-cryptography",
       "source": "Decrypt",
-      "date": "30 listopada",
-      "body": "Chairman Tom Lee pointed to fears that AI may be breaking encryption like 2048-bit RSA to argue institutions will flock to blockchain settlement—but cryptographers say the underlying result…"
+      "date": "3 grudnia",
+      "body": "The Ethereum co-founder said researchers should publish their findings openly, or at least say which algorithms are affected."
     },
     {
       "title": "Ethereum devs set Glamsterdam’s Hoodi rollout for mid-December after delays",
@@ -39,13 +46,6 @@
       "source": "Cointelegraph",
       "date": "23 listopada",
       "body": "BTCS sold more than half its Ether holdings to reduce leverage following the market sell-off, while BitMine added another 7,819 ETH to its treasury."
-    },
-    {
-      "title": "Ethereum’s Glamsterdam upgrade could slip to May 2027 over compatibility concerns",
-      "url": "https://cointelegraph.com/news/ethereum-glamsterdam-could-slip-to-may-2027?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "date": "19 listopada",
-      "body": "Ethereum developers are weighing changes to gas pricing proposals that could disrupt existing smart contracts, after contacting at least 50 affected companies."
     }
   ]
 }
