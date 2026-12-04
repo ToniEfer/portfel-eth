@@ -1,10 +1,25 @@
 {
-  "updated": "2026-12-04T07:54:16.304Z",
+  "updated": "2026-12-04T20:48:01.623Z",
   "sources": [
+    "CoinDesk",
     "Cointelegraph",
     "Decrypt"
   ],
   "items": [
+    {
+      "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
+      "url": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
+      "source": "CoinDesk",
+      "date": "4 grudnia",
+      "body": "Ethereum developers have agreed to remove a major anti-censorship feature from the planned Hegotá upgrade as concerns over AI-assisted cryptography attacks accelerate work on…"
+    },
+    {
+      "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
+      "url": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "date": "4 grudnia",
+      "body": "BlackRock said redirecting some L2 fees would strengthen ETH value accrual for token holders, arguing that expanding blob capacity would not necessarily mean higher fees paid to the…"
+    },
     {
       "title": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
       "url": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
@@ -32,20 +47,6 @@
       "source": "Cointelegraph",
       "date": "25 listopada",
       "body": "Ethlabs co-founder Julian Ma told Cointelegraph that AI poses a more immediate threat as Ethereum prepares for one of its biggest security overhauls since the Merge."
-    },
-    {
-      "title": "Ethereum Foundation doubles protocol security team ahead of overhaul",
-      "url": "https://cointelegraph.com/news/ethereum-foundation-doubles-protocol-security-team-amid-ai-quantum-overhaul?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "date": "24 listopada",
-      "body": "The foundation said its next upgrade will be harder than the Merge, and the required pace of development will make it easier to ship bugs."
-    },
-    {
-      "title": "BTCS offloads $44M in ETH to reduce DeFi debt amid market downturn",
-      "url": "https://cointelegraph.com/news/btcs-offloads-44m-eth-reduce-defi-debt-market-downturn?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "date": "23 listopada",
-      "body": "BTCS sold more than half its Ether holdings to reduce leverage following the market sell-off, while BitMine added another 7,819 ETH to its treasury."
     }
   ]
 }
