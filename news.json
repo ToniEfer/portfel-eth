@@ -1,11 +1,18 @@
 {
-  "updated": "2026-12-04T20:48:01.623Z",
+  "updated": "2026-12-06T20:28:28.988Z",
   "sources": [
+    "Decrypt",
     "CoinDesk",
-    "Cointelegraph",
-    "Decrypt"
+    "Cointelegraph"
   ],
   "items": [
+    {
+      "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
+      "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+      "source": "Decrypt",
+      "date": "6 grudnia",
+      "body": "The Ethereum Foundation says a curve used by Tornado Cash and other privacy tools is insecure, even against non-quantum attackers."
+    },
     {
       "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
       "url": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
@@ -40,13 +47,6 @@
       "source": "Cointelegraph",
       "date": "27 listopada",
       "body": "Glamsterdam’s Hoodi upgrade was delayed in October after concerns that changes to gas pricing could break some existing smart contracts."
-    },
-    {
-      "title": "Ethereum Foundation backs Keccak-256 to counter quantum, AI threats",
-      "url": "https://cointelegraph.com/news/ethereum-foundation-keccak-256-counter-quantum-ai-threats?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "date": "25 listopada",
-      "body": "Ethlabs co-founder Julian Ma told Cointelegraph that AI poses a more immediate threat as Ethereum prepares for one of its biggest security overhauls since the Merge."
     }
   ]
 }
