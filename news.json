@@ -1,30 +1,23 @@
 {
-  "updated": "2026-12-08T01:57:43.214Z",
+  "updated": "2026-12-08T18:20:05.703Z",
   "sources": [
-    "Cointelegraph",
-    "Decrypt"
+    "CoinDesk",
+    "Cointelegraph"
   ],
   "items": [
+    {
+      "title": "Ethereum Foundation warns Tornado Cash users to withdraw funds, but $400 million remains",
+      "url": "https://www.coindesk.com/tech/2026/12/08/ethereum-foundation-warns-tornado-cash-users-to-withdraw-funds-but-usd400-million-remains",
+      "source": "CoinDesk",
+      "date": "8 grudnia",
+      "body": "Ethereum researchers say the math protecting Tornado Cash may no longer be secure, even against ordinary computers."
+    },
     {
       "title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
       "url": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "date": "8 grudnia",
       "body": "Chainalysis said the crypto mixer is experiencing its largest and most sustained outflows since it was sanctioned by the US Treasury in 2022."
-    },
-    {
-      "title": "'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash",
-      "url": "https://decrypt.co/384712/fire-ready-aim-tom-lee-buys-ethereum-dip-quantum-crash",
-      "source": "Decrypt",
-      "date": "7 grudnia",
-      "body": "Bitmine Chairman Tom Lee dismissed the quantum- and AI-driven crash as a \"fire, ready, aim\" reaction, citing Anthropic and OpenAI's assurance that their findings don't affect post-quantum…"
-    },
-    {
-      "title": "Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
-      "url": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
-      "source": "Decrypt",
-      "date": "6 grudnia",
-      "body": "The Ethereum Foundation says a curve used by Tornado Cash and other privacy tools is insecure, even against non-quantum attackers."
     },
     {
       "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
@@ -46,6 +39,13 @@
       "source": "Cointelegraph",
       "date": "27 listopada",
       "body": "Glamsterdam’s Hoodi upgrade was delayed in October after concerns that changes to gas pricing could break some existing smart contracts."
+    },
+    {
+      "title": "Ethereum Foundation backs Keccak-256 to counter quantum, AI threats",
+      "url": "https://cointelegraph.com/news/ethereum-foundation-keccak-256-counter-quantum-ai-threats?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "date": "25 listopada",
+      "body": "Ethlabs co-founder Julian Ma told Cointelegraph that AI poses a more immediate threat as Ethereum prepares for one of its biggest security overhauls since the Merge."
     }
   ]
 }
