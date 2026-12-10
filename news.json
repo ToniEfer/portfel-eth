@@ -1,24 +1,38 @@
 {
-  "updated": "2026-12-10T02:58:28.789Z",
+  "updated": "2026-12-10T22:37:30.430Z",
   "sources": [
-    "Decrypt",
+    "Cointelegraph",
     "CoinDesk",
-    "Cointelegraph"
+    "Decrypt"
   ],
   "items": [
+    {
+      "title": "Ethereum weighs greater power for large validators to counter quantum threats",
+      "url": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "date": "10 grudnia",
+      "body": "Ethereum’s proposed quantum-resistant upgrade would rely on fewer validators, with major staking entities such as Lido and Bitmine potentially playing a key role."
+    },
+    {
+      "title": "Crypto has more blockchains than it can pay for. 2027 might close more of them",
+      "url": "https://www.coindesk.com/tech/2026/12/10/crypto-has-more-blockchains-than-it-can-pay-for-2027-might-close-more-of-them",
+      "source": "CoinDesk",
+      "date": "10 grudnia",
+      "body": "Three networks took more than 90% of the transaction fees in a sample of 18 Ethereum layer 2s. As more operators wind down, users face deadlines to get their money out."
+    },
+    {
+      "title": "Ethereum Foundation sets first Kernel funding review for Q2 2027",
+      "url": "https://cointelegraph.com/news/ethereum-foundation-framework-funding-critical-infrastructure?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "date": "10 grudnia",
+      "body": "The Ethereum Kernel identifies what it takes to keep the network running, how much that work costs and what funders should pay for first."
+    },
     {
       "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
       "url": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
       "source": "Decrypt",
       "date": "9 grudnia",
       "body": "The Ethereum Foundation wants to accelerate its Hegotá upgrade to the first quarter of 2027, giving users quantum-resistant wallet technology while developers work to secure the network’s…"
-    },
-    {
-      "title": "Crypto Long & Short: Crypto had a head start on last week’s security scare",
-      "url": "https://www.coindesk.com/coindesk-indices/2026/12/09/crypto-long-and-short-crypto-had-a-head-start-on-last-week-s-security-scare",
-      "source": "CoinDesk",
-      "date": "9 grudnia",
-      "body": "Reports that AI models had found a weakness in the cryptography securing Bitcoin and Ethereum helped send bitcoin from nearly $60,000 to just over $40,000 in five days."
     },
     {
       "title": "Ethereum Foundation declares ‘war mode’ to fast-track quantum security",
@@ -28,25 +42,11 @@
       "body": "The Ethereum Foundation is targeting a first-quarter Hegotá release in 2027 to secure the network’s execution layer against quantum and AI threats."
     },
     {
-      "title": "Ethereum Foundation enters 'war mode' to protect network against quantum and AI attacks",
-      "url": "https://www.coindesk.com/tech/2026/12/09/ethereum-foundation-enters-war-mode-to-protect-network-against-quantum-and-ai-attacks",
-      "source": "CoinDesk",
-      "date": "9 grudnia",
-      "body": "The foundation has made cryptographic security the top priority for all its staff and is exploring ways to protect both wallets and validators by March 2027."
-    },
-    {
       "title": "Ethereum’s post-quantum testnet hums along 18 hours after launch",
       "url": "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "date": "9 grudnia",
       "body": "Developers are testing whether the network can handle larger quantum-resistant validator signatures without slowing down block finalization."
-    },
-    {
-      "title": "ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
-      "url": "https://decrypt.co/384815/eth-hype-btc-silver-nvda-most-traded-perps-on-decrypt",
-      "source": "Decrypt",
-      "date": "8 grudnia",
-      "body": "Cryptography fears sent Bitcoin to its lowest level since January 2024, while traders cashed swings in silver and scandal-hit Nvidia"
     }
   ]
 }
