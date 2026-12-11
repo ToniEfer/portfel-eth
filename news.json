@@ -1,11 +1,18 @@
 {
-  "updated": "2026-12-10T22:37:30.430Z",
+  "updated": "2026-12-11T15:01:31.438Z",
   "sources": [
+    "Decrypt",
     "Cointelegraph",
-    "CoinDesk",
-    "Decrypt"
+    "CoinDesk"
   ],
   "items": [
+    {
+      "title": "Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
+      "url": "https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates",
+      "source": "Decrypt",
+      "date": "11 grudnia",
+      "body": "Coinbase shared new details on its post-quantum plans, and Ethereum devs are sacrificing roadmap features to push post-quantum faster."
+    },
     {
       "title": "Ethereum weighs greater power for large validators to counter quantum threats",
       "url": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
@@ -40,13 +47,6 @@
       "source": "Cointelegraph",
       "date": "9 grudnia",
       "body": "The Ethereum Foundation is targeting a first-quarter Hegotá release in 2027 to secure the network’s execution layer against quantum and AI threats."
-    },
-    {
-      "title": "Ethereum’s post-quantum testnet hums along 18 hours after launch",
-      "url": "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "date": "9 grudnia",
-      "body": "Developers are testing whether the network can handle larger quantum-resistant validator signatures without slowing down block finalization."
     }
   ]
 }
