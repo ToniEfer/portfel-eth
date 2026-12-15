@@ -1,11 +1,31 @@
 {
-  "updated": "2026-12-14T13:59:25.267Z",
+  "updated": "2026-12-15T13:53:51.502Z",
   "sources": [
     "Decrypt",
-    "Cointelegraph",
-    "CoinDesk"
+    "Cointelegraph"
   ],
   "items": [
+    {
+      "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
+      "url": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms",
+      "source": "Decrypt",
+      "date": "15 grudnia",
+      "body": "Ethereum's co-founder said 128-bit security may not be future-proof as AI advances, and the network should eventually upgrade."
+    },
+    {
+      "title": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
+      "url": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "date": "15 grudnia",
+      "body": "Buterin says Ethereum should strive for at least 160 bits of security, as AI will make it easier to break cryptographic standards."
+    },
+    {
+      "title": "Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak",
+      "url": "https://decrypt.co/385093/bitmine-one-weekly-buy-away-from-ending-steak",
+      "source": "Decrypt",
+      "date": "14 grudnia",
+      "body": "The firm added 7,578 ETH to reach 4.99% of supply, leaving it within a week's buy of the 5% cap Tom Lee has vowed to stop at—even as a falling ETH price shrinks the dollar value of its…"
+    },
     {
       "title": "Morning Minute: Washington Turns AI on the Hackers",
       "url": "https://decrypt.co/385046/morning-minute-washington-turns-ai-on-the-hackers",
@@ -26,27 +46,6 @@
       "source": "Decrypt",
       "date": "14 grudnia",
       "body": "Ethereum's co-founder said banks' power to reverse payments protects users less than people think, and crypto can offer clearer guarantees."
-    },
-    {
-      "title": "Ethereum's Glamsterdam test, central bank rate decisions: Crypto Week Ahead",
-      "url": "https://www.coindesk.com/markets/2026/12/14/ethereum-s-glamsterdam-test-central-bank-rate-decisions-crypto-week-ahead",
-      "source": "CoinDesk",
-      "date": "14 grudnia",
-      "body": "Your look at what's coming in the week starting Dec. 14."
-    },
-    {
-      "title": "Ethereum's 25-day staking wait has flipped from getting in to getting out",
-      "url": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out",
-      "source": "CoinDesk",
-      "date": "13 grudnia",
-      "body": "Nearly 1.5 million ETH is waiting to leave staking, reversing the queue seen in October. Separately, developers rejected Lido's request to delay Ethereum's next major upgrade."
-    },
-    {
-      "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
-      "url": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
-      "source": "Decrypt",
-      "date": "13 grudnia",
-      "body": "Hash-based signatures rely only on hash functions to resist quantum attacks. Zcash, Ethereum and Bitcoin developers all want to use them."
     }
   ]
 }
