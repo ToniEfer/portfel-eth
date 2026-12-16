@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-15T13:53:51.502Z",
+  "updated": "2026-12-16T08:31:08.444Z",
   "sources": [
-    "Decrypt",
-    "Cointelegraph"
+    "Cointelegraph",
+    "Decrypt"
   ],
   "items": [
+    {
+      "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
+      "url": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "date": "16 grudnia",
+      "body": "Migrating to specialized post-quantum wallets carries risks, including the possibility of users locking themselves out of their accounts."
+    },
+    {
+      "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
+      "url": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "date": "15 grudnia",
+      "body": "The Glamsterdam upgrade could increase daily withdrawal capacity more than fivefold, as analysts weigh the potential impact on Ether’s price."
+    },
     {
       "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
       "url": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms",
@@ -32,20 +46,6 @@
       "source": "Decrypt",
       "date": "14 grudnia",
       "body": "Meanwhile, Vitalik continues his “war mode” arc and Bitcoin closed its first green weekly candle in 10 weeks."
-    },
-    {
-      "title": "Vitalik Buterin floats 2-day window to cancel crypto transfers",
-      "url": "https://cointelegraph.com/news/vitalik-buterin-two-day-transfer-delay-fraud?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "date": "14 grudnia",
-      "body": "Vitalik Buterin outlined a wallet security model that could give users two days to cancel transfers, arguing that programmable wallets could offer better fraud protection than banks."
-    },
-    {
-      "title": "Vitalik Buterin: Crypto Lets You 'Choose Your Own Reversibility'",
-      "url": "https://decrypt.co/385038/vitalik-buterin-crypto-lets-you-choose-your-own-reversibility",
-      "source": "Decrypt",
-      "date": "14 grudnia",
-      "body": "Ethereum's co-founder said banks' power to reverse payments protects users less than people think, and crypto can offer clearer guarantees."
     }
   ]
 }
