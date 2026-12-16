@@ -1,10 +1,25 @@
 {
-  "updated": "2026-12-16T08:31:08.444Z",
+  "updated": "2026-12-16T21:01:26.885Z",
   "sources": [
     "Cointelegraph",
+    "CoinDesk",
     "Decrypt"
   ],
   "items": [
+    {
+      "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
+      "url": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "date": "16 grudnia",
+      "body": "Ethereum’s staking exit queue reaches 1.52 million ETH as Figment says the Glamsterdam upgrade could cut exit waits from 26 days to about a week."
+    },
+    {
+      "title": "Ether's slump leaves Tether's USDT as crypto's second-largest token",
+      "url": "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token",
+      "source": "CoinDesk",
+      "date": "16 grudnia",
+      "body": "Your day-ahead look for Dec. 16, 2026"
+    },
     {
       "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
       "url": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
@@ -32,20 +47,6 @@
       "source": "Cointelegraph",
       "date": "15 grudnia",
       "body": "Buterin says Ethereum should strive for at least 160 bits of security, as AI will make it easier to break cryptographic standards."
-    },
-    {
-      "title": "Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak",
-      "url": "https://decrypt.co/385093/bitmine-one-weekly-buy-away-from-ending-steak",
-      "source": "Decrypt",
-      "date": "14 grudnia",
-      "body": "The firm added 7,578 ETH to reach 4.99% of supply, leaving it within a week's buy of the 5% cap Tom Lee has vowed to stop at—even as a falling ETH price shrinks the dollar value of its…"
-    },
-    {
-      "title": "Morning Minute: Washington Turns AI on the Hackers",
-      "url": "https://decrypt.co/385046/morning-minute-washington-turns-ai-on-the-hackers",
-      "source": "Decrypt",
-      "date": "14 grudnia",
-      "body": "Meanwhile, Vitalik continues his “war mode” arc and Bitcoin closed its first green weekly candle in 10 weeks."
     }
   ]
 }
