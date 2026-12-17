@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T21:01:26.885Z",
+  "updated": "2026-12-17T22:02:25.371Z",
   "sources": [
     "Cointelegraph",
     "CoinDesk",
@@ -7,18 +7,32 @@
   ],
   "items": [
     {
+      "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
+      "url": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "date": "17 grudnia",
+      "body": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure."
+    },
+    {
+      "title": "Coinbase’s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats",
+      "url": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
+      "source": "CoinDesk",
+      "date": "17 grudnia",
+      "body": "The Ethereum layer-2 network is targeting the first quarter of 2027 for accounts that can use quantum-resistant signatures."
+    },
+    {
+      "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
+      "url": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
+      "source": "Decrypt",
+      "date": "17 grudnia",
+      "body": "Justin Drake said Binance was moving into “bunker mode” and urged Tornado Cash users to withdraw within days as AI accelerates research into breaking the cryptography that protects crypto…"
+    },
+    {
       "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
       "url": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "date": "16 grudnia",
       "body": "Ethereum’s staking exit queue reaches 1.52 million ETH as Figment says the Glamsterdam upgrade could cut exit waits from 26 days to about a week."
-    },
-    {
-      "title": "Ether's slump leaves Tether's USDT as crypto's second-largest token",
-      "url": "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token",
-      "source": "CoinDesk",
-      "date": "16 grudnia",
-      "body": "Your day-ahead look for Dec. 16, 2026"
     },
     {
       "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
@@ -33,20 +47,6 @@
       "source": "Cointelegraph",
       "date": "15 grudnia",
       "body": "The Glamsterdam upgrade could increase daily withdrawal capacity more than fivefold, as analysts weigh the potential impact on Ether’s price."
-    },
-    {
-      "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
-      "url": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms",
-      "source": "Decrypt",
-      "date": "15 grudnia",
-      "body": "Ethereum's co-founder said 128-bit security may not be future-proof as AI advances, and the network should eventually upgrade."
-    },
-    {
-      "title": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
-      "url": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "date": "15 grudnia",
-      "body": "Buterin says Ethereum should strive for at least 160 bits of security, as AI will make it easier to break cryptographic standards."
     }
   ]
 }
