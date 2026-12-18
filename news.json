@@ -1,11 +1,32 @@
 {
-  "updated": "2026-12-17T22:02:25.371Z",
+  "updated": "2026-12-18T12:41:22.879Z",
   "sources": [
     "Cointelegraph",
     "CoinDesk",
     "Decrypt"
   ],
   "items": [
+    {
+      "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
+      "url": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "date": "18 grudnia",
+      "body": "Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum."
+    },
+    {
+      "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
+      "url": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "date": "18 grudnia",
+      "body": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded."
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "date": "18 grudnia",
+      "body": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
     {
       "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
       "url": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
@@ -26,27 +47,6 @@
       "source": "Decrypt",
       "date": "17 grudnia",
       "body": "Justin Drake said Binance was moving into “bunker mode” and urged Tornado Cash users to withdraw within days as AI accelerates research into breaking the cryptography that protects crypto…"
-    },
-    {
-      "title": "Ethereum staking holds up despite 1.5M ETH exit queue: Figment",
-      "url": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "date": "16 grudnia",
-      "body": "Ethereum’s staking exit queue reaches 1.52 million ETH as Figment says the Glamsterdam upgrade could cut exit waits from 26 days to about a week."
-    },
-    {
-      "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
-      "url": "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "date": "16 grudnia",
-      "body": "Migrating to specialized post-quantum wallets carries risks, including the possibility of users locking themselves out of their accounts."
-    },
-    {
-      "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
-      "url": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "date": "15 grudnia",
-      "body": "The Glamsterdam upgrade could increase daily withdrawal capacity more than fivefold, as analysts weigh the potential impact on Ether’s price."
     }
   ]
 }
