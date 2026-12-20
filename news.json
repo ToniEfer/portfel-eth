@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-19T17:01:11.132Z",
+  "updated": "2026-12-20T12:10:39.201Z",
   "sources": [
-    "Decrypt",
     "Cointelegraph",
-    "CoinDesk"
+    "Decrypt"
   ],
   "items": [
+    {
+      "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+      "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "date": "20 grudnia",
+      "body": "Developers have scheduled two upgrades for the Hegótá fork next year"
+    },
     {
       "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
       "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
@@ -40,13 +46,6 @@
       "source": "Cointelegraph",
       "date": "17 grudnia",
       "body": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure."
-    },
-    {
-      "title": "Coinbase’s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats",
-      "url": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
-      "source": "CoinDesk",
-      "date": "17 grudnia",
-      "body": "The Ethereum layer-2 network is targeting the first quarter of 2027 for accounts that can use quantum-resistant signatures."
     }
   ]
 }
