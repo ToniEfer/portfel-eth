@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-20T12:10:39.201Z",
+  "updated": "2026-12-20T17:19:16.629Z",
   "sources": [
     "Cointelegraph",
     "Decrypt"
   ],
   "items": [
+    {
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "date": "20 grudnia",
+      "body": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
     {
       "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
       "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
@@ -18,13 +25,6 @@
       "source": "Decrypt",
       "date": "19 grudnia",
       "body": "Ethereum scaling networks Base and Arbitrum are pushing for quantum-resistant upgrades. Here's how the networks are approaching it."
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "date": "18 grudnia",
-      "body": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
       "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
