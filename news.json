@@ -1,17 +1,10 @@
 {
-  "updated": "2026-12-20T17:19:16.629Z",
+  "updated": "2026-12-21T05:36:30.742Z",
   "sources": [
     "Cointelegraph",
     "Decrypt"
   ],
   "items": [
-    {
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "date": "20 grudnia",
-      "body": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
-    },
     {
       "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
       "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
@@ -46,6 +39,13 @@
       "source": "Cointelegraph",
       "date": "17 grudnia",
       "body": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure."
+    },
+    {
+      "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
+      "url": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
+      "source": "Decrypt",
+      "date": "17 grudnia",
+      "body": "Justin Drake said Binance was moving into “bunker mode” and urged Tornado Cash users to withdraw within days as AI accelerates research into breaking the cryptography that protects crypto…"
     }
   ]
 }
