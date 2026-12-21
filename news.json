@@ -1,10 +1,32 @@
 {
-  "updated": "2026-12-21T05:36:30.742Z",
+  "updated": "2026-12-21T15:12:49.178Z",
   "sources": [
+    "Decrypt",
     "Cointelegraph",
-    "Decrypt"
+    "CoinDesk"
   ],
   "items": [
+    {
+      "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
+      "url": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
+      "source": "Decrypt",
+      "date": "21 grudnia",
+      "body": "Bitmine now holds 6.1 million ETH, 17 months after launching its treasury strategy. It hasn't said whether its weekly buying will stop."
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "date": "21 grudnia",
+      "body": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "title": "Ethereum plans to suspend security penalty over quantum attack concerns",
+      "url": "https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns",
+      "source": "CoinDesk",
+      "date": "21 grudnia",
+      "body": "Developers agreed to temporarily stop punishing validators for casting conflicting votes after identifying how an attacker could get more than 130,000 innocent validators penalized at once."
+    },
     {
       "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
       "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
@@ -25,27 +47,6 @@
       "source": "Cointelegraph",
       "date": "18 grudnia",
       "body": "Liquidation revenue from December’s sell-off helped Aave close the funding gap on Ethereum, but a $40 million shortfall remains on Arbitrum."
-    },
-    {
-      "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
-      "url": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "date": "18 grudnia",
-      "body": "Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded."
-    },
-    {
-      "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
-      "url": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "date": "17 grudnia",
-      "body": "S&P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure."
-    },
-    {
-      "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
-      "url": "https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
-      "source": "Decrypt",
-      "date": "17 grudnia",
-      "body": "Justin Drake said Binance was moving into “bunker mode” and urged Tornado Cash users to withdraw within days as AI accelerates research into breaking the cryptography that protects crypto…"
     }
   ]
 }
