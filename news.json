@@ -1,11 +1,18 @@
 {
-  "updated": "2026-12-23T22:54:20.334Z",
+  "updated": "2026-12-24T13:49:19.841Z",
   "sources": [
-    "Decrypt",
     "Cointelegraph",
+    "Decrypt",
     "CoinDesk"
   ],
   "items": [
+    {
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "date": "24 grudnia",
+      "body": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
     {
       "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
       "url": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
@@ -40,13 +47,6 @@
       "source": "Decrypt",
       "date": "22 grudnia",
       "body": "Tom Lee's Bitmine finally reached his goal of accumulating 5% of the ETH supply. So what is he focused on next?"
-    },
-    {
-      "title": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
-      "url": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund",
-      "source": "CoinDesk",
-      "date": "22 grudnia",
-      "body": "The U.S. asset manager's fund would issue shares on Ethereum through Superstate, joining a growing number of traditional financial firms looking to manage the assets backing digital dollars."
     }
   ]
 }
