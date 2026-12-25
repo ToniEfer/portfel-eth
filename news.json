@@ -1,11 +1,17 @@
 {
-  "updated": "2026-12-25T05:57:01.328Z",
+  "updated": "2026-12-25T13:43:02.706Z",
   "sources": [
-    "Decrypt",
     "Cointelegraph",
-    "CoinDesk"
+    "Decrypt"
   ],
   "items": [
+    {
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "date": "25 grudnia",
+      "body": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
     {
       "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
       "url": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
@@ -26,13 +32,6 @@
       "source": "Cointelegraph",
       "date": "23 grudnia",
       "body": "Paribu CEO Yasin Oral said hackers stole $13.6 million from the exchange’s hot wallets in 12 minutes before its security system blocked further unauthorized requests."
-    },
-    {
-      "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
-      "url": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
-      "source": "CoinDesk",
-      "date": "23 grudnia",
-      "body": "Developers agreed to adopt a proposal that would concentrate the power to finalize transactions among up to 6,144 large validators as Ethereum prepares for quantum-resistant cryptography."
     },
     {
       "title": "Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?",
