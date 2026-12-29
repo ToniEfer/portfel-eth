@@ -1,17 +1,31 @@
 {
-  "updated": "2026-12-28T22:25:09.058Z",
+  "updated": "2026-12-29T19:55:50.510Z",
   "sources": [
+    "Decrypt",
     "Cointelegraph",
-    "CoinDesk",
-    "Decrypt"
+    "CoinDesk"
   ],
   "items": [
+    {
+      "title": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
+      "url": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
+      "source": "Decrypt",
+      "date": "29 grudnia",
+      "body": "Having hit its self-imposed 5% cap on Ethereum's supply, the Tom Lee-led treasury company ended a 76-week buying streak—pivoting to share buybacks and staking yield."
+    },
     {
       "title": "Here’s what happened in crypto today",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "date": "28 grudnia",
+      "date": "29 grudnia",
       "body": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "title": "Lido plans January governance vote for post-quantum staking transition",
+      "url": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "date": "29 grudnia",
+      "body": "Lido’s proposed migration would require node operators to register quantum-resistant keys or risk losing about 73 days of staking rewards."
     },
     {
       "title": "Lido moves $400 million in ether after contractor breach cuts staking returns",
@@ -33,20 +47,6 @@
       "source": "Cointelegraph",
       "date": "28 grudnia",
       "body": "Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle…"
-    },
-    {
-      "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
-      "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "date": "25 grudnia",
-      "body": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach."
-    },
-    {
-      "title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
-      "url": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
-      "source": "Decrypt",
-      "date": "23 grudnia",
-      "body": "Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list."
     }
   ]
 }
