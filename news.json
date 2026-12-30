@@ -1,9 +1,8 @@
 {
-  "updated": "2026-12-30T06:19:08.024Z",
+  "updated": "2026-12-30T23:29:24.238Z",
   "sources": [
     "Cointelegraph",
-    "Decrypt",
-    "CoinDesk"
+    "Decrypt"
   ],
   "items": [
     {
@@ -12,6 +11,13 @@
       "source": "Cointelegraph",
       "date": "30 grudnia",
       "body": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
+      "url": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss_tag_ethereum&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "date": "30 grudnia",
+      "body": "Researchers claim to have developed a faster method for attacking two elliptic curves using conventional computers, though Bitcoin and Ethereum face no immediate threat."
     },
     {
       "title": "Ethereum to pause attester slashing amid AI security concerns",
@@ -33,13 +39,6 @@
       "source": "Cointelegraph",
       "date": "29 grudnia",
       "body": "Lido’s proposed migration would require node operators to register quantum-resistant keys or risk losing about 73 days of staking rewards."
-    },
-    {
-      "title": "Lido moves $400 million in ether after contractor breach cuts staking returns",
-      "url": "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns",
-      "source": "CoinDesk",
-      "date": "28 grudnia",
-      "body": "Launchnodes shut down affected systems as a precaution, while Lido estimates the disruption could cost depositors 421 ETH in penalties and missed rewards."
     },
     {
       "title": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
